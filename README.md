@@ -48,3 +48,9 @@ You can run this project locally by following these steps 👇
 ```bash
 git clone https://github.com/ZainMushtaq9/Agricultural-Bot.git
 cd Agricultural-Bot
+
+---
+
+**Author:** Muhammad Zain Mushtaq — AI/ML Engineer & Data Scientist, Multan, Pakistan
+
+**Portfolio:** [zainmushtaq9.github.io](https://zainmushtaq9.github.io/) · **LinkedIn:** [Muhammad Zain Mushtaq](https://www.linkedin.com/in/muhammad-zain-mushtaq-ab54871b2)
